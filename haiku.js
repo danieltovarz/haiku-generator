@@ -3,8 +3,8 @@
 // Palabras organizadas por sílabas: { silabas: ["palabra", ...] }
 const palabras = {
   naturaleza: {
-    1: ["mar", "sol", "luz", "río", "flor", "voz", "viento", "lluvia"],
-    2: ["luna", "nube", "brisa", "piedra", "bosque", "selva", "niebla"],
+    1: ["mar", "sol", "luz", "río", "flor", "voz"],
+    2: ["luna", "nube", "brisa", "piedra", "bosque", "selva", "niebla", "viento", "lluvia"],
     3: ["montaña", "cascada", "tormenta", "mariposa", "amanecer"],
     4: ["primavera", "horizonte", "naturaleza"],
   },
@@ -16,8 +16,8 @@ const palabras = {
   },
   colores: {
     1: ["gris", "rojo", "azul", "verde", "blanco"],
-    2: ["dorado", "negro", "lila", "violeta"],
-    3: ["escarlata", "turquesa", "plateado"],
+    2: ["negro", "lila"],
+    3: ["dorado", "escarlata", "turquesa", "plateado", "violeta"],
   },
   acciones: {
     1: ["cae", "vuela", "crece", "duerme", "llora"],
